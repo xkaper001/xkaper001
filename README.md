@@ -22,9 +22,8 @@
 <img src="https://raw.githubusercontent.com/xkaper001/xkaper001/output/snake.svg" alt="Snake animation" />
 
 ###
-
 <p align="center">
-  <img src="https://giews.fra.appwrite.run/xkaper001/terminal" alt="Views"/>
+  <img src="https://giews.xkaper.dev/xkaper001/terminal-glow" alt="https://giews.xkaper.dev/?u=xkaper001"/>
 </p>
 
 
